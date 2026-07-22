@@ -55,6 +55,26 @@ img {
 .card:hover {
   box-shadow: 0.1rem 0.2rem 0.8rem rgba(205, 202, 202, 0.1);
 }
+
+.dot {
+  height: 1.5rem;
+  width: 1.5rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.red {
+  background-color: red;
+}
+
+.green {
+  background-color: green;
+}
+
+.black {
+  background-color: black;
+}
+
 /*  Reset code and common end here*/
 
 /* navbar starts here */
@@ -265,8 +285,20 @@ main {
   .hidden {
     display: none;
   }
+  .products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+  }
 }
 @media (max-width: 768px) {
+  .products {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+  }
 }
 @media (max-width: 600px) {
 }
